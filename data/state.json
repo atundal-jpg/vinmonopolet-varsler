@@ -43,7 +43,7 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:19.310806"
+      "last_checked": "2026-12-01T14:10:46.940324"
     },
     "producer_20491001": {
       "in_store": true,
@@ -51,7 +51,7 @@
       "stores": [
         "Oslo, Briskeby"
       ],
-      "last_checked": "2026-12-01T14:01:19.310825"
+      "last_checked": "2026-12-01T14:10:46.940343"
     },
     "producer_20490601": {
       "in_store": true,
@@ -59,7 +59,7 @@
       "stores": [
         "Oslo, Briskeby"
       ],
-      "last_checked": "2026-12-01T14:01:19.310830"
+      "last_checked": "2026-12-01T14:10:46.940348"
     },
     "producer_20490905": {
       "in_store": false,
@@ -73,7 +73,7 @@
       "stores": [
         "Oslo, Briskeby"
       ],
-      "last_checked": "2026-12-01T14:01:19.310833"
+      "last_checked": "2026-12-01T14:10:46.940352"
     },
     "producer_20490805": {
       "in_store": true,
@@ -87,7 +87,7 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:19.465924"
+      "last_checked": "2026-12-01T14:10:47.131134"
     },
     "producer_20491101": {
       "in_store": true,
@@ -95,7 +95,7 @@
       "stores": [
         "Oslo, Frogner"
       ],
-      "last_checked": "2026-12-01T14:01:19.465943"
+      "last_checked": "2026-12-01T14:10:47.131153"
     },
     "producer_20491401": {
       "in_store": true,
@@ -103,7 +103,7 @@
       "stores": [
         "Oslo, Vinderen"
       ],
-      "last_checked": "2026-12-01T14:01:19.465947"
+      "last_checked": "2026-12-01T14:10:47.131157"
     },
     "producer_20489105": {
       "in_store": false,
@@ -117,7 +117,7 @@
       "stores": [
         "Oslo, Skøyen"
       ],
-      "last_checked": "2026-12-01T14:01:19.465952"
+      "last_checked": "2026-12-01T14:10:47.131161"
     },
     "producer_20491501": {
       "in_store": true,
@@ -125,97 +125,97 @@
       "stores": [
         "Oslo, Skøyen"
       ],
-      "last_checked": "2026-12-01T14:01:19.465955"
+      "last_checked": "2026-12-01T14:10:47.131165"
     },
     "producer_17333901": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337235"
+      "last_checked": "2026-12-01T14:10:55.201653"
     },
     "producer_16628401": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337248"
+      "last_checked": "2026-12-01T14:10:55.201668"
     },
     "producer_16627301": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337253"
+      "last_checked": "2026-12-01T14:10:55.201672"
     },
     "producer_12467301": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337256"
+      "last_checked": "2026-12-01T14:10:55.201675"
     },
     "producer_12473305": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337258"
+      "last_checked": "2026-12-01T14:10:55.201677"
     },
     "producer_12467901": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337260"
+      "last_checked": "2026-12-01T14:10:55.201678"
     },
     "producer_12468001": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337261"
+      "last_checked": "2026-12-01T14:10:55.201680"
     },
     "producer_17334001": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337267"
+      "last_checked": "2026-12-01T14:10:55.201686"
     },
     "producer_12468201": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337269"
+      "last_checked": "2026-12-01T14:10:55.201687"
     },
     "producer_16627801": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337273"
+      "last_checked": "2026-12-01T14:10:55.201691"
     },
     "producer_17333801": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337276"
+      "last_checked": "2026-12-01T14:10:55.201694"
     },
     "producer_12473601": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337280"
+      "last_checked": "2026-12-01T14:10:55.201698"
     },
     "producer_19532501": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337282"
+      "last_checked": "2026-12-01T14:10:55.201700"
     },
     "producer_19531701": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:28.337286"
+      "last_checked": "2026-12-01T14:10:55.201704"
     },
     "17005901": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:03.944405"
+      "last_checked": "2026-12-01T14:10:32.374409"
     },
     "20571205": {
       "in_store": true,
@@ -229,7 +229,7 @@
         "Oslo, Skøyen",
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337251"
+      "last_checked": "2026-12-01T14:10:55.201670"
     },
     "producer_20705601": {
       "in_store": true,
@@ -238,7 +238,7 @@
         "Oslo, Skøyen",
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337263"
+      "last_checked": "2026-12-01T14:10:55.201682"
     },
     "producer_20706201": {
       "in_store": true,
@@ -247,7 +247,7 @@
         "Oslo, Skøyen",
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337265"
+      "last_checked": "2026-12-01T14:10:55.201684"
     },
     "producer_20706101": {
       "in_store": true,
@@ -256,7 +256,7 @@
         "Oslo, Skøyen",
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337271"
+      "last_checked": "2026-12-01T14:10:55.201689"
     },
     "producer_20705801": {
       "in_store": true,
@@ -265,7 +265,7 @@
         "Oslo, Skøyen",
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337274"
+      "last_checked": "2026-12-01T14:10:55.201692"
     },
     "producer_20706001": {
       "in_store": true,
@@ -273,7 +273,7 @@
       "stores": [
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337278"
+      "last_checked": "2026-12-01T14:10:55.201696"
     },
     "producer_20706301": {
       "in_store": true,
@@ -281,7 +281,7 @@
       "stores": [
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337284"
+      "last_checked": "2026-12-01T14:10:55.201702"
     },
     "producer_20705905": {
       "in_store": true,
@@ -289,7 +289,7 @@
       "stores": [
         "Oslo, Aker Brygge"
       ],
-      "last_checked": "2026-12-01T14:01:28.337287"
+      "last_checked": "2026-12-01T14:10:55.201705"
     },
     "producer_19794701": {
       "in_store": false,
@@ -309,7 +309,7 @@
       "stores": [
         "Oslo, Ullevaal Stadion"
       ],
-      "last_checked": "2026-12-01T14:01:14.450206"
+      "last_checked": "2026-12-01T14:10:42.270432"
     },
     "producer_20742301": {
       "in_store": false,
@@ -335,7 +335,7 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:06.615622"
+      "last_checked": "2026-12-01T14:10:34.756065"
     },
     "producer_20366901": {
       "in_store": false,
@@ -355,7 +355,7 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:32.659542"
+      "last_checked": "2026-12-01T14:10:59.317715"
     },
     "producer_20924001": {
       "in_store": true,
@@ -363,7 +363,7 @@
       "stores": [
         "Oslo, CC Vest"
       ],
-      "last_checked": "2026-12-01T14:01:14.450185"
+      "last_checked": "2026-12-01T14:10:42.270411"
     },
     "producer_20923901": {
       "in_store": true,
@@ -371,7 +371,7 @@
       "stores": [
         "Oslo, CC Vest"
       ],
-      "last_checked": "2026-12-01T14:01:14.450201"
+      "last_checked": "2026-12-01T14:10:42.270428"
     },
     "producer_20136501": {
       "in_store": false,
@@ -414,19 +414,19 @@
       "stores": [
         "Oslo, Vinderen"
       ],
-      "last_checked": "2026-12-01T14:01:23.223690"
+      "last_checked": "2026-12-01T14:10:50.702425"
     },
     "producer_20993901": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:23.397770"
+      "last_checked": "2026-12-01T14:10:50.884478"
     },
     "producer_20749101": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:39.984514"
+      "last_checked": "2026-12-01T14:11:06.974433"
     },
     "producer_19516101": {
       "in_store": true,
@@ -448,13 +448,13 @@
       "stores": [
         "Oslo, Frogner"
       ],
-      "last_checked": "2026-12-01T14:01:14.450209"
+      "last_checked": "2026-12-01T14:10:42.270436"
     },
     "producer_21130105": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:14.767655"
+      "last_checked": "2026-12-01T14:10:42.467585"
     },
     "producer_20991505": {
       "in_store": true,
@@ -462,7 +462,7 @@
       "stores": [
         "Oslo, Skøyen"
       ],
-      "last_checked": "2026-12-01T14:01:14.767672"
+      "last_checked": "2026-12-01T14:10:42.467603"
     },
     "producer_21129805": {
       "in_store": true,
@@ -482,7 +482,7 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:09.075300"
+      "last_checked": "2026-12-01T14:10:37.424396"
     },
     "producer_20517201": {
       "in_store": false,
@@ -506,64 +506,64 @@
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:11.715631"
+      "last_checked": "2026-12-01T14:10:39.833325"
     },
     "producer_20749601": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:44.925683"
+      "last_checked": "2026-12-01T14:11:11.844288"
     },
     "producer_20749701": {
       "in_store": false,
       "delivery": false,
       "stores": [],
-      "last_checked": "2026-12-01T14:01:44.925698"
+      "last_checked": "2026-12-01T14:11:11.844302"
     }
   },
   "producer_products": {
     "Dom. Hubert Lamy": [
       "21130305",
-      "20923901",
-      "20742501",
       "20924001",
       "21130105",
+      "20742501",
+      "20923901",
       "20991505"
     ],
     "Produttori del Barbaresco": [
-      "20491201",
-      "20490601",
       "20491501",
-      "20490501",
-      "20491401",
-      "20490701",
       "20491001",
       "20491101",
-      "20491301"
+      "20490501",
+      "20491301",
+      "20490701",
+      "20490601",
+      "20491201",
+      "20491401"
     ],
     "Dom. Raveneau": [
-      "16628401",
-      "12468201",
-      "20705801",
       "12473601",
-      "20706101",
-      "16627801",
-      "20705601",
-      "12473305",
-      "20706201",
+      "12468201",
       "17333901",
-      "19532501",
-      "20706001",
-      "12467901",
-      "20706301",
-      "12467301",
-      "16627301",
       "19531701",
+      "16627801",
+      "20705701",
+      "12467901",
+      "19532501",
+      "20705801",
+      "20705601",
       "17333801",
-      "20705905",
+      "12473305",
       "12468001",
+      "20706201",
+      "20705905",
+      "20706101",
+      "20706001",
+      "12467301",
+      "16628401",
       "17334001",
-      "20705701"
+      "20706301",
+      "16627301"
     ],
     "Elise Bougy": [
       "17285901"
@@ -580,8 +580,8 @@
       "20927905"
     ],
     "Petit Clergeot": [
-      "20993901",
-      "20994001"
+      "20994001",
+      "20993901"
     ],
     "Chartogne-Taillet": [
       "20749101"
