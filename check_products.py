@@ -138,9 +138,12 @@ def search_products(producer_name, category=None):
     producer_to_brand_key() er en GJETNING på Vinmonopolets interne
     brand-nøkkel, og den gjetningen treffer ikke alltid (aksenter,
     forkortelser, uvanlig rekkefølge på ord, osv). Gir brand-søket 0 treff,
-    faller vi tilbake til et fritekstsøk på produsentnavnet, og etterfiltrerer
-    på at produktnavnet faktisk starter med produsentnavnet – slik unngår vi
-    både å gå glipp av produsenten OG å plukke opp urelaterte treff.
+    faller vi tilbake til et fritekstsøk på produsentnavnet. Vi stoler på
+    Vinmonopolets egen relevanssøk + kategorifilter for presisjonen her –
+    et tidligere forsøk på å etterfiltrere på at produktnavnet starter med
+    produsentnavnet ga falske negativer for produsenter som selger under et
+    eget merkenavn (f.eks. Cédric Bouchard -> «Roses de Jeanne»), og
+    produktsvaret har ingen egen produsent/merke-felt å verifisere mot.
     """
     brand_key = producer_to_brand_key(producer_name)
     query = f":name-asc:brand:{brand_key}"
@@ -156,12 +159,7 @@ def search_products(producer_name, category=None):
             cat_key = CATEGORY_MAP.get(category.lower(), category.lower())
             fallback_query += f":mainCategory:{cat_key}"
 
-        candidates, nearby_store_names = _run_product_search(fallback_query)
-        needle = producer_name.strip().lower()
-        all_products = [
-            p for p in candidates
-            if p.get("name", "").strip().lower().startswith(needle)
-        ]
+        all_products, nearby_store_names = _run_product_search(fallback_query)
         if all_products:
             print(f"    🔁  Brand-nøkkel '{brand_key}' ga 0 treff for '{producer_name}' – "
                   f"falt tilbake til fritekstsøk ({len(all_products)} treff).")
