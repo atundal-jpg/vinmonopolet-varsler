@@ -32,7 +32,7 @@ jobs:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
-        run: python diagnose_brand.py
+        run: python check_products.py
  
       - name: Lagre tilstand (state.json) tilbake til repo
         run: |
