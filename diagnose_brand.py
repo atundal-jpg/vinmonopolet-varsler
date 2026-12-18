@@ -37,9 +37,13 @@ def run_search(query, label):
     print(f"[{label}] query={query!r} -> {len(products)} treff")
     for p in products[:10]:
         print(f"    - {p.get('name')!r} (id={p.get('code')}) status={p.get('status')}")
-    if products:
-        print("    FULL JSON FØRSTE PRODUKT:")
-        print(json.dumps(products[0], ensure_ascii=False, indent=2)[:3000])
+    facet_codes = [f.get("code") for f in data.get("facets", [])]
+    print(f"    alle facet-koder: {facet_codes}")
+    for facet in data.get("facets", []):
+        if "brand" in str(facet.get("code","")).lower():
+            print(f"    FACET {facet.get('code')}:")
+            for v in facet.get("values", [])[:15]:
+                print(f"        {v.get('code')!r} -> {v.get('name')!r} (count={v.get('count')})")
     return products
 
 producer = "Cédric Bouchard"
