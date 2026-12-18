@@ -37,6 +37,9 @@ def run_search(query, label):
     print(f"[{label}] query={query!r} -> {len(products)} treff")
     for p in products[:10]:
         print(f"    - {p.get('name')!r} (id={p.get('code')}) status={p.get('status')}")
+    if products:
+        print("    FULL JSON FØRSTE PRODUKT:")
+        print(json.dumps(products[0], ensure_ascii=False, indent=2)[:3000])
     return products
 
 producer = "Cédric Bouchard"
@@ -44,21 +47,4 @@ brand_key = producer_to_brand_key(producer)
 print(f"producer_to_brand_key({producer!r}) = {brand_key!r}")
 print()
 
-run_search(f":name-asc:brand:{brand_key}:mainCategory:musserende_vin", "brand-guess+category")
-print()
-run_search(f":name-asc:brand:{brand_key}", "brand-guess only")
-print()
-run_search(f"{producer}:relevance:mainCategory:musserende_vin", "fallback fritekst+category")
-print()
-run_search(f"{producer}:relevance", "fallback fritekst only")
-print()
-
-# Try a plausible corrected brand key (transliterated accents)
-import unicodedata
-def strip_accents(s):
-    return ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c))
-
-alt_key = producer_to_brand_key(strip_accents(producer))
-print(f"alternative (accent-stripped) brand key = {alt_key!r}")
-run_search(f":name-asc:brand:{alt_key}:mainCategory:musserende_vin", "accent-stripped brand+category")
-run_search(f":name-asc:brand:{alt_key}", "accent-stripped brand only")
+run_search(f"{producer}:relevance", "fallback fritekst only (full json)")
